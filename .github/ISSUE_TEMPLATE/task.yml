@@ -1,0 +1,64 @@
+name: "📋 タスク"
+description: "作業タスクを作成する"
+labels: ["task"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: "タスク概要"
+      description: "何をするか"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "完了条件"
+      description: "このタスクが完了と言える条件"
+      value: |
+        - [ ] 
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: "作業内容"
+      description: "具体的な作業ステップ（チェックリスト）"
+      value: |
+        - [ ] 
+        - [ ] 
+        - [ ] 
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "優先度"
+      options:
+        - "🔴 High — 今すぐ"
+        - "🟡 Medium — 今週中"
+        - "🟢 Low — いつでも"
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: "見積もり"
+      options:
+        - "XS — 〜1時間"
+        - "S — 〜半日"
+        - "M — 〜1日"
+        - "L — 〜3日"
+        - "XL — 1週間以上"
+    validations:
+      required: true
+  - type: input
+    id: due_date
+    attributes:
+      label: "期限"
+      description: "YYYY-MM-DD 形式（任意）"
+      placeholder: "2026-02-10"
+  - type: textarea
+    id: context
+    attributes:
+      label: "関連情報"
+      description: "関連Issue、PR、ドキュメント等のリンク"
