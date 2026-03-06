@@ -6,6 +6,16 @@ body:
     attributes:
       value: |
         バグ報告ありがとうございます。できるだけ詳しく記入してください。
+  - type: dropdown
+    id: target_environment
+    attributes:
+      label: "発生環境"
+      description: "バグが発生した環境を選択してください"
+      options:
+        - staging
+        - production
+    validations:
+      required: true
   - type: textarea
     id: summary
     attributes:
