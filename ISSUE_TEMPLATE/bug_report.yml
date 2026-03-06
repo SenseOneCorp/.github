@@ -1,0 +1,60 @@
+name: バグ報告
+description: バグや不具合を報告する
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 環境
+      description: バグが発生した環境を選択してください
+      options:
+        - staging
+        - production
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: バグの内容
+      description: 発生している問題を詳しく説明してください
+      placeholder: 何が起きていますか？
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: バグを再現するための手順を記載してください
+      placeholder: |
+        1. '...' に移動
+        2. '...' をクリック
+        3. '...' までスクロール
+        4. エラーが発生
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する動作
+      description: 本来どのように動作すべきですか？
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: スクリーンショット
+      description: 可能であればスクリーンショットを添付してください
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 追加情報
+      description: ブラウザ、OS、その他関連する情報があれば記載してください
+    validations:
+      required: false
